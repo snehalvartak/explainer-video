@@ -1,0 +1,4 @@
+[
+  {"id":"s01_square","narration":"If we double the side of this square, how much room will it take up?","visual":"A blue unit square sits in the lower left of a larger outline. The outline expands to twice the side length."},
+  {"id":"s02_count","narration":"Two squares fit across, and two rows fit vertically. Doubling both dimensions gives us four times the area.","visual":"Three more blue squares fill the outline. The four tiles remain visible beneath the equation."}
+]
